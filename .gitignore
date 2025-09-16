@@ -1,0 +1,9 @@
+### Terraform ###
+# Diretórios locais .terraform
+**/.terraform/*
+
+# arquivos .tfstate
+*.tfstate
+*.tfstate.*
+
+*.pem
