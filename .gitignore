@@ -1,7 +1,7 @@
 ### Terraform ###
 # Diretórios locais .terraform
 **/.terraform/*
-
+*.terraform.lock.hcl
 # arquivos .tfstate
 *.tfstate
 *.tfstate.*
